@@ -1,0 +1,26 @@
+# Executables
+urlchecker
+urlchecker.exe
+*.exe
+
+# Go build
+/bin/
+/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Temporary files
+*.tmp
+*.log
+
+*urls.txt

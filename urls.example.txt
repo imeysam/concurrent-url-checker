@@ -1,0 +1,6 @@
+# Example URL list
+
+https://google.com
+https://github.com
+https://stackoverflow.com
+https://golang.org

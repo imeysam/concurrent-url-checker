@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/imeysam/concurrent-url-checker/cmd/urlchecker"
+	"github.com/imeysam/concurrent-url-checker/cmd"
 )
 
 func main() {
 
-	if err := urlchecker.Execute(); err != nil {
+	if err := cmd.Execute(); err != nil {
 		fmt.Fprintln(os.Stderr, "Error:", err)
 		os.Exit(1)
 	}
